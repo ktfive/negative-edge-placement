@@ -1,0 +1,56 @@
+{
+ "Vehicle": {
+  "n": 846,
+  "t_pre": 0.13,
+  "t_B": 0.005,
+  "full": 0.67,
+  "band": 0.005,
+  "sp_sweep": 68.6,
+  "sp_total": 4.7
+ },
+ "Yeast": {
+  "n": 1484,
+  "t_pre": 0.42,
+  "t_B": 0.007,
+  "full": 3.68,
+  "band": 0.007,
+  "sp_sweep": 263.4,
+  "sp_total": 8.6
+ },
+ "Segmentation": {
+  "n": 2310,
+  "t_pre": 1.27,
+  "t_B": 0.009,
+  "full": 13.11,
+  "band": 0.007,
+  "sp_sweep": 792.8,
+  "sp_total": 10.2
+ },
+ "Letter-5k": {
+  "n": 5000,
+  "t_pre": 2.07,
+  "t_B": 0.031,
+  "full": 3.5,
+  "band": 0.023,
+  "sp_sweep": 64.5,
+  "sp_total": 1.6
+ },
+ "Optdigits": {
+  "n": 5620,
+  "t_pre": 2.16,
+  "t_B": 0.03,
+  "full": 1.45,
+  "band": 0.011,
+  "sp_sweep": 36.3,
+  "sp_total": 0.7
+ },
+ "Pendigits": {
+  "n": 10992,
+  "t_pre": 2.56,
+  "t_B": 0.058,
+  "full": 5.72,
+  "band": 0.017,
+  "sp_sweep": 76.0,
+  "sp_total": 2.2
+ }
+}
